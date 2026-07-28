@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "West Tripura",
+    "state": "Tripura"
+  },
+  {
+    "id": 2,
+    "name": "South Tripura",
+    "state": "Tripura"
+  },
+  {
+    "id": 3,
+    "name": "North Tripura",
+    "state": "Tripura"
+  },
+  {
+    "id": 4,
+    "name": "Dhalai",
+    "state": "Tripura"
+  },
+  {
+    "id": 5,
+    "name": "Unakoti",
+    "state": "Tripura"
+  },
+  {
+    "id": 6,
+    "name": "Khowai",
+    "state": "Tripura"
+  },
+  {
+    "id": 7,
+    "name": "Gomati",
+    "state": "Tripura"
+  },
+  {
+    "id": 8,
+    "name": "Sepahijala",
+    "state": "Tripura"
+  }
+]

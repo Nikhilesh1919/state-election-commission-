@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Tripura Board of Secondary Education (TBSE)",
+    "department_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Directorate of Health Services (DHS)",
+    "department_id": 2
+  },
+  {
+    "id": 3,
+    "name": "District Administration",
+    "department_id": 3
+  },
+  {
+    "id": 4,
+    "name": "Tripura Police Department",
+    "department_id": 4
+  },
+  {
+    "id": 5,
+    "name": "Tripura State Electricity Corporation Ltd (TSECL)",
+    "department_id": 5
+  }
+]

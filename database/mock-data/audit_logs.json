@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "action": "SYSTEM_SEEDED",
+    "details": "Database reset and seeded with state of Tripura records.",
+    "ip_address": "127.0.0.1",
+    "created_at": "2026-07-28T10:56:25.686Z"
+  }
+]

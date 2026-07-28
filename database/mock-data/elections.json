@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Tripura Legislative Assembly Election 2028",
+    "date": "2028-02-18",
+    "start_date": "2028-01-15",
+    "end_date": "2028-02-25",
+    "description": "Assembly Elections for 60 constituencies of Tripura",
+    "type": "General Assembly",
+    "state": "Tripura",
+    "year": 2028
+  },
+  {
+    "id": 2,
+    "name": "Lok Sabha General Election 2026",
+    "date": "2026-04-20",
+    "start_date": "2026-03-01",
+    "end_date": "2026-05-15",
+    "description": "Parliamentary Elections for West & East Tripura constituencies",
+    "type": "Parliamentary",
+    "state": "Tripura",
+    "year": 2026
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Education Department"
+  },
+  {
+    "id": 2,
+    "name": "Health & Family Welfare"
+  },
+  {
+    "id": 3,
+    "name": "Revenue Department"
+  },
+  {
+    "id": 4,
+    "name": "Home Department"
+  },
+  {
+    "id": 5,
+    "name": "Power Department"
+  }
+]

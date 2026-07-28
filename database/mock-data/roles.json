@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "District Election Officer (DEO)",
+    "description": "Coordinates and supervises all work in connection with the preparation and revision of electoral rolls and conduct of elections in the district."
+  },
+  {
+    "id": 2,
+    "name": "Electoral Registration Officer (ERO)",
+    "description": "Responsible for the preparation and revision of electoral rolls for the assembly constituencies."
+  },
+  {
+    "id": 3,
+    "name": "Returning Officer (RO)",
+    "description": "Conducts the election in the constituency and is responsible for receiving nominations, scrutinizing papers, and declaring results."
+  },
+  {
+    "id": 4,
+    "name": "Assistant Electoral Registration Officer (AERO)",
+    "description": "Assists the Electoral Registration Officer in the performance of their duties and registration of electors."
+  },
+  {
+    "id": 5,
+    "name": "Assistant Returning Officer (ARO)",
+    "description": "Assists the Returning Officer in the performance of their functions regarding the conduct of elections."
+  }
+]

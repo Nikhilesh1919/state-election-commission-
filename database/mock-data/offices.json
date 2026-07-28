@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "DM Office Agartala",
+    "organisation_id": 3,
+    "district_id": 1
+  },
+  {
+    "id": 2,
+    "name": "DM Office Udaipur",
+    "organisation_id": 3,
+    "district_id": 7
+  },
+  {
+    "id": 3,
+    "name": "TBSE Head Office Agartala",
+    "organisation_id": 1,
+    "district_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Bishalgarh Police Station",
+    "organisation_id": 4,
+    "district_id": 8
+  },
+  {
+    "id": 5,
+    "name": "TSECL Udaipur Sub-Division",
+    "organisation_id": 5,
+    "district_id": 7
+  },
+  {
+    "id": 6,
+    "name": "Sabroom Subdivision Office",
+    "organisation_id": 3,
+    "district_id": 2
+  },
+  {
+    "id": 7,
+    "name": "Dharmanagar Sub-Division Office",
+    "organisation_id": 3,
+    "district_id": 3
+  },
+  {
+    "id": 8,
+    "name": "Ambassa District Hospital",
+    "organisation_id": 2,
+    "district_id": 4
+  },
+  {
+    "id": 9,
+    "name": "Kailashahar Subdivision Office",
+    "organisation_id": 3,
+    "district_id": 5
+  },
+  {
+    "id": 10,
+    "name": "Khowai Power Station",
+    "organisation_id": 5,
+    "district_id": 6
+  },
+  {
+    "id": 11,
+    "name": "TBSE Dharmanagar Education Office",
+    "organisation_id": 1,
+    "district_id": 3
+  },
+  {
+    "id": 12,
+    "name": "TBSE Ambassa Education Office",
+    "organisation_id": 1,
+    "district_id": 4
+  },
+  {
+    "id": 13,
+    "name": "TBSE Kailashahar Education Office",
+    "organisation_id": 1,
+    "district_id": 5
+  },
+  {
+    "id": 14,
+    "name": "TBSE Khowai Education Office",
+    "organisation_id": 1,
+    "district_id": 6
+  },
+  {
+    "id": 15,
+    "name": "TBSE Bishalgarh Education Office",
+    "organisation_id": 1,
+    "district_id": 8
+  },
+  {
+    "id": 16,
+    "name": "Agartala District Hospital",
+    "organisation_id": 2,
+    "district_id": 1
+  }
+]

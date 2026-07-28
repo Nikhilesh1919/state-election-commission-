@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Sadar",
+    "district_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Mohanpur",
+    "district_id": 1
+  },
+  {
+    "id": 3,
+    "name": "Jirania",
+    "district_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Belonia",
+    "district_id": 2
+  },
+  {
+    "id": 5,
+    "name": "Sabroom",
+    "district_id": 2
+  },
+  {
+    "id": 6,
+    "name": "Santirbazar",
+    "district_id": 2
+  },
+  {
+    "id": 7,
+    "name": "Dharmanagar",
+    "district_id": 3
+  },
+  {
+    "id": 8,
+    "name": "Panisagar",
+    "district_id": 3
+  },
+  {
+    "id": 9,
+    "name": "Kanchanpur",
+    "district_id": 3
+  },
+  {
+    "id": 10,
+    "name": "Ambassa",
+    "district_id": 4
+  },
+  {
+    "id": 11,
+    "name": "Kamalpur",
+    "district_id": 4
+  },
+  {
+    "id": 12,
+    "name": "Gandacharra",
+    "district_id": 4
+  },
+  {
+    "id": 13,
+    "name": "Kailashahar",
+    "district_id": 5
+  },
+  {
+    "id": 14,
+    "name": "Kumarghat",
+    "district_id": 5
+  },
+  {
+    "id": 15,
+    "name": "Khowai",
+    "district_id": 6
+  },
+  {
+    "id": 16,
+    "name": "Teliamura",
+    "district_id": 6
+  },
+  {
+    "id": 17,
+    "name": "Udaipur",
+    "district_id": 7
+  },
+  {
+    "id": 18,
+    "name": "Amarpur",
+    "district_id": 7
+  },
+  {
+    "id": 19,
+    "name": "Karook",
+    "district_id": 7
+  },
+  {
+    "id": 20,
+    "name": "Bishalgarh",
+    "district_id": 8
+  },
+  {
+    "id": 21,
+    "name": "Sonamura",
+    "district_id": 8
+  },
+  {
+    "id": 22,
+    "name": "Jampuijala",
+    "district_id": 8
+  }
+]
