@@ -225,7 +225,7 @@ export const Sidebar = ({ isOpen, closeSidebar }) => {
           textAlign: 'center',
           lineHeight: 1.5,
         }}>
-          © 2026 Election Commission of India.<br />All rights reserved.
+          © 2026 State Electon Commission, Tripura.<br />All rights reserved.
         </div>
       </aside>
     </>
