@@ -327,7 +327,7 @@ export default function Dashboard() {
 
       {/* ══ 4. FOOTER ════════════════════════════════════════════ */}
       <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 4px', borderTop:'1px solid #e8edf5', flexWrap:'wrap', gap:8 }}>
-        <span style={{ fontSize:11, color:'#94a3b8' }}>© 2026 Election Commission of India. All rights reserved.</span>
+        <span style={{ fontSize:11, color:'#94a3b8' }}>© 2026 State Election Commission, Tripura. All rights reserved.</span>
         <div style={{ display:'flex', gap:16, alignItems:'center' }}>
           <span style={{ fontSize:11, color:'#94a3b8' }}>Version 2.0.0</span>
           <a href="#" style={{ fontSize:11, color:'#64748b', textDecoration:'none' }}
