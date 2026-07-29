@@ -7,13 +7,13 @@ const FONT_SIZES = { small: '14px', normal: '16px', large: '18px' };
 // Language content map
 const LANG_CONTENT = {
   en: {
-    govLine: 'भारत सरकार  •  GOVERNMENT OF INDIA  •  Ministry of Law & Justice',
+    govLine: 'भारत सरकार  •  STATE ELECTION COMMISSION, TRIPURA  •  Ministry of Law & Justice',
     hindi: 'हिन्दी',
     english: 'English',
     orgHindi: 'भारत निर्वाचन आयोग',
-    orgEnglish: 'ELECTION COMMISSION OF INDIA',
+    orgEnglish: 'STATE ELECTION COMMISSION, TRIPURA',
     subtitle: 'GEMS — National Electoral Logistics Portal',
-    userTitle: 'ECI Administrator',
+    userTitle: 'SEC Administrator',
     userRole: 'Super User',
   },
   hi: {
